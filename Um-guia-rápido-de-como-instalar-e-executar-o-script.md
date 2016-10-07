@@ -3,7 +3,7 @@
 
 Esse é um script simples criado em ShellScript feito para facilitar a instalação do Arch Linux e evitar digitar tanto. Inicialmente eu criei esse script para uso pessoal e para fins de estudo, mas você pode usar para qualquer outro motivo. E se você quiser ajudar e contribuir com esse projeto, sinta-se livre pois é gratuito e de código aberto para você fazer o que quiser.
 
-É um script destinado à usuário intermediários/avançados, porque não instala todas as coisas do zero. Isso só vai instalar e configurar os pacotes após montar seu sistema na partição '/mnt' e mudar para o chroot do Arch.
+É um script destinado ao usuário intermediário/avançado, porque não instala todas as coisas do zero. Isso só vai instalar e configurar os pacotes após montar seu sistema na partição '/mnt' e mudar para o chroot do Arch.
 
 Se você é um novato e não sabe muita coisa sobre o Arch Linux, recomendo ler a [Wiki do ArchLinux](https://wiki.archlinux.org/index.php/Main_page_(Portugu%C3%AAs)).
 
